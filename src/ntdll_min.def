@@ -1,0 +1,19 @@
+LIBRARY ntdll.dll
+EXPORTS
+_vsnprintf
+_snwprintf
+strlen
+strrchr
+strncpy
+strchr
+wcslen
+wcsrchr
+memset
+memcpy
+_wtoi
+wcscmp
+_snprintf
+sscanf
+strcmp
+strcpy
+memcmp

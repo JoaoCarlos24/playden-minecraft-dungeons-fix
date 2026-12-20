@@ -1,0 +1,22 @@
+# Switches added to the embedded Chromium (CEF) command line.
+# One per line: "name" or "name=value". Lines starting with # are ignored.
+# Edit this file and start the game again: no rebuild needed.
+
+# Run the renderer, GPU and utility work as threads in the game,
+# because a PS5 title cannot start helper programs.
+single-process
+in-process-gpu
+no-sandbox
+no-zygote
+
+# Draw the page on the CPU.
+disable-gpu
+disable-gpu-compositing
+
+# Fewer extra services to start.
+disable-extensions
+enable-features=NetworkServiceInProcess
+
+# Optional: lets a PC on the LAN fill the sign-in page at http://<PS5 IP>:9223.
+# Off by default: anyone on the network could see the sign-in page while it is on.
+#remote-debugging-port=9222
